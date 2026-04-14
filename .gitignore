@@ -9,10 +9,13 @@
 /.idea
 /.nova
 /.phpunit.cache
-/.swarm
+/.swarm/
 /.vscode
 /.zed
+/agentdb.rvf
+/agentdb.rvf.lock
 /auth.json
+.claude/memory.db
 /node_modules
 /public/build
 /public/hot
