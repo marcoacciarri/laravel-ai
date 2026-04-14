@@ -1,0 +1,38 @@
+import { queryParams, type RouteQueryOptions, type RouteDefinition } from './../../../../../wayfinder'
+/**
+* @see \Laravel\Jetstream\Http\Controllers\CurrentTeamController::update
+* @see vendor/laravel/jetstream/src/Http/Controllers/CurrentTeamController.php:17
+* @route '/current-team'
+*/
+export const update = (options?: RouteQueryOptions): RouteDefinition<'put'> => ({
+    url: update.url(options),
+    method: 'put',
+})
+
+update.definition = {
+    methods: ["put"],
+    url: '/current-team',
+} satisfies RouteDefinition<["put"]>
+
+/**
+* @see \Laravel\Jetstream\Http\Controllers\CurrentTeamController::update
+* @see vendor/laravel/jetstream/src/Http/Controllers/CurrentTeamController.php:17
+* @route '/current-team'
+*/
+update.url = (options?: RouteQueryOptions) => {
+    return update.definition.url + queryParams(options)
+}
+
+/**
+* @see \Laravel\Jetstream\Http\Controllers\CurrentTeamController::update
+* @see vendor/laravel/jetstream/src/Http/Controllers/CurrentTeamController.php:17
+* @route '/current-team'
+*/
+update.put = (options?: RouteQueryOptions): RouteDefinition<'put'> => ({
+    url: update.url(options),
+    method: 'put',
+})
+
+const CurrentTeamController = { update }
+
+export default CurrentTeamController
